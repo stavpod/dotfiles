@@ -66,7 +66,7 @@ local cursor      = "hyprctl setcursor clay 24"
 hl.on("hyprland.start", function()
     hl.exec_cmd("awww-daemon --no-cache")
     hl.exec_cmd("waybar")
-    hl.exec_cmd("/home/stavpod/.config/hypr/scripts/change_wallpaper.sh")
+    hl.exec_cmd("swww img /home/stavpod/Pictures/wallpapers/kon3.jpg")
     hl.exec_cmd("swaync")
     hl.exec_cmd(cursor)
 end)
@@ -222,7 +222,6 @@ hl.bind("XF86AudioMute",        hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_S
 
 -- Скриншот и обои
 hl.bind(mainMod .. " + SHIFT + S", hl.dsp.exec_cmd("~/.config/hypr/scripts/screenshot.sh"))
-hl.bind("SUPER + W", hl.dsp.exec_cmd("/home/stavpod/.config/hypr/scripts/change_wallpaper.sh"))
 
 -- Уведы
 hl.bind(mainMod .. " + N", hl.dsp.exec_cmd("swaync-client -t -sw"))
