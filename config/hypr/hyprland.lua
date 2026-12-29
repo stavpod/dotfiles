@@ -64,12 +64,11 @@ local cursor      = "hyprctl setcursor clay 24"
 ---- АВТОСТАРТ ----
 -------------------
 hl.on("hyprland.start", function()
-    hl.exec_cmd("awww-daemon")
+    hl.exec_cmd("awww-daemon --no-cache")
     hl.exec_cmd("waybar")
-    hl.exec_cmd("~/.config/hypr/scripts/change_wallpaper.sh")
+    hl.exec_cmd("/home/stavpod/.config/hypr/scripts/change_wallpaper.sh")
     hl.exec_cmd("swaync")
     hl.exec_cmd(cursor)
-    hl.exec_cmd("/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1")
 end)
 
 -------------------------------
@@ -222,8 +221,14 @@ hl.bind("XF86AudioLowerVolume", hl.dsp.exec_cmd("wpctl set-volume @DEFAULT_AUDIO
 hl.bind("XF86AudioMute",        hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"),      { locked = true, repeating = true })
 
 -- Скриншот и обои
-hl.bind("Print",     hl.dsp.exec_cmd("~/.config/hypr/scripts/screenshot.sh"))
-hl.bind("SUPER + W", hl.dsp.exec_cmd("~/.config/hypr/scripts/change_wallpaper.sh"))
+hl.bind(mainMod .. " + SHIFT + S", hl.dsp.exec_cmd("~/.config/hypr/scripts/screenshot.sh"))
+hl.bind("SUPER + W", hl.dsp.exec_cmd("/home/stavpod/.config/hypr/scripts/change_wallpaper.sh"))
 
 -- Уведы
 hl.bind(mainMod .. " + N", hl.dsp.exec_cmd("swaync-client -t -sw"))
+
+-- Move active window with mainMod + SHIFT + arrow keys
+hl.bind(mainMod .. " + SHIFT + left",  hl.dsp.window.move({ direction = "left" }))
+hl.bind(mainMod .. " + SHIFT + right", hl.dsp.window.move({ direction = "right" }))
+hl.bind(mainMod .. " + SHIFT + up",    hl.dsp.window.move({ direction = "up" }))
+hl.bind(mainMod .. " + SHIFT + down",  hl.dsp.window.move({ direction = "down" }))

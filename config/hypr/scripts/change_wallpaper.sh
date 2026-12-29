@@ -1,6 +1,6 @@
 #!/bin/bash
 
-DIR="$HOME/Pictures/oboi/Обои"
+DIR="$HOME/Pictures/wallpapers"
 
 # 1. Сбор всех картинок в массив
 mapfile -t WALLPAPERS < <(find "$DIR" -type f \( -name "*.jpg" -o -name "*.png" -o -name "*.jpeg" \) )
@@ -16,6 +16,7 @@ RANDOM_INDEX=$(( RANDOM % ${#WALLPAPERS[@]} ))
 WALLPAPER="${WALLPAPERS[$RANDOM_INDEX]}"
 
 # 3. Генерируем палитру
+if [ -f "$DIR/kon3.jpg" ]; then WALLPAPER="$DIR/kon3.jpg"; fi
 wal -i "$WALLPAPER" -q
 
 # Смена обоев
