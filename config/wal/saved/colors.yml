@@ -1,0 +1,24 @@
+wallpaper: "/home/stavpod/Pictures/wallpapers/kon3.jpg"
+
+special:
+    background: "#0c0906"
+    foreground: "#e3ddce"
+    cursor: "#e3ddce"
+
+colors:
+    color0: "#0c0906"
+    color1: "#917260"
+    color2: "#798376"
+    color3: "#A18B74"
+    color4: "#D2AC61"
+    color5: "#AAA38F"
+    color6: "#D8AE99"
+    color7: "#e3ddce"
+    color8: "#9e9a90"
+    color9: "#917260"
+    color10: "#798376"
+    color11: "#A18B74"
+    color12: "#D2AC61"
+    color13: "#AAA38F"
+    color14: "#D8AE99"
+    color15: "#e3ddce"

@@ -1,0 +1,23 @@
+" Special
+let wallpaper  = "/home/stavpod/Pictures/wallpapers/kon3.jpg"
+let background = "#0c0906"
+let foreground = "#e3ddce"
+let cursor     = "#e3ddce"
+
+" Colors
+let color0  = "#0c0906"
+let color1  = "#917260"
+let color2  = "#798376"
+let color3  = "#A18B74"
+let color4  = "#D2AC61"
+let color5  = "#AAA38F"
+let color6  = "#D8AE99"
+let color7  = "#e3ddce"
+let color8  = "#9e9a90"
+let color9  = "#917260"
+let color10 = "#798376"
+let color11 = "#A18B74"
+let color12 = "#D2AC61"
+let color13 = "#AAA38F"
+let color14 = "#D8AE99"
+let color15 = "#e3ddce"

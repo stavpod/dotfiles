@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/stavpod/Pictures/wallpapers/4.png",
+    "alpha": "100",
+    "special": {
+        "background": "#0c0c0b",
+        "foreground": "#e5e7e8",
+        "cursor": "#e5e7e8"
+    },
+    "colors": {
+        "color0": "#0c0c0b",
+        "color1": "#7F8180",
+        "color2": "#929596",
+        "color3": "#ADB1B2",
+        "color4": "#BCBFC0",
+        "color5": "#BEC1C4",
+        "color6": "#CED1D3",
+        "color7": "#e5e7e8",
+        "color8": "#a0a1a2",
+        "color9": "#7F8180",
+        "color10": "#929596",
+        "color11": "#ADB1B2",
+        "color12": "#BCBFC0",
+        "color13": "#BEC1C4",
+        "color14": "#CED1D3",
+        "color15": "#e5e7e8"
+    }
+}

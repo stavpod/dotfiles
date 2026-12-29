@@ -1,0 +1,21 @@
+set $wallpaper /home/stavpod/Pictures/wallpapers/kon3.jpg
+
+set $background #0c0906
+set $foreground #e3ddce
+
+set $color0 #0c0906
+set $color1 #917260
+set $color2 #798376
+set $color3 #A18B74
+set $color4 #D2AC61
+set $color5 #AAA38F
+set $color6 #D8AE99
+set $color7 #e3ddce
+set $color8 #9e9a90
+set $color9 #917260
+set $color10 #798376
+set $color11 #A18B74
+set $color12 #D2AC61
+set $color13 #AAA38F
+set $color14 #D8AE99
+set $color15 #e3ddce
