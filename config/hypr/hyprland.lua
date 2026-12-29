@@ -66,7 +66,7 @@ local cursor      = "hyprctl setcursor clay 24"
 hl.on("hyprland.start", function()
     hl.exec_cmd("awww-daemon --no-cache")
     hl.exec_cmd("waybar")
-    hl.exec_cmd("swww img /home/stavpod/Pictures/wallpapers/kon3.jpg")
+    hl.exec_cmd("sleep 1 && awww img /home/stavpod/Pictures/wallpapers/kon3.jpg")
     hl.exec_cmd("swaync")
     hl.exec_cmd(cursor)
 end)
