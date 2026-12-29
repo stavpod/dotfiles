@@ -1,0 +1,7 @@
+firefox
+steam
+wireshark-qt
+nmap
+obs-studio
+telegram-desktop
+imv

@@ -1,0 +1,3 @@
+discord
+reaper
+visual-studio-code-bin
